@@ -1,0 +1,33 @@
+:root {
+  --primary: #3498db;
+  --padding: 20px;
+}
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+nav {
+  background: var(--primary);
+  color: white;
+  padding: var(--padding);
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: var(--padding);
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: var(--padding);
+}
